@@ -43,7 +43,7 @@ public class FlumeHelper {
   public static IConfigurable buildIConfigurable(String name, final String clazzName, final ImmutableMap<String, String> config, final String prefix) {
     IConfigurable obj = null;
     try {
-      obj = (IConfigurable)Class.forName(clazzName).newInstance();
+      obj = (IConfigurable)Class.forName(clazzName).getDeclaredConstructor().newInstance();
       if (name != null) {
         ((INamedObject)obj).setName(name);
       }

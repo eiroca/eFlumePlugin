@@ -55,7 +55,7 @@ public class HeaderRegEx extends HeaderAction {
       force = true;
     }
     else {
-      force = new Boolean(String.valueOf(value));
+      force = Boolean.parseBoolean(String.valueOf(value));
     }
     source = pRegExSource.get();
     rule = RegularExpression.build(getName(), pRegExPattern.get(), pRegExEngine.get());

@@ -50,7 +50,7 @@ public class HeaderSession extends HeaderAction {
       force = true;
     }
     else {
-      force = new Boolean(String.valueOf(value));
+      force = Boolean.parseBoolean(String.valueOf(value));
     }
     key = pSessionKey.get();
     validate = pSessionValidate.get();
